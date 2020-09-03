@@ -15,6 +15,7 @@
 | :---        |    :----:   |:---                 |
 | id      | integer  | not null, primary key      |
 | title   | string        | not null              |
+| url     | string        | not null              |
 | description | string        |                   |
 | user_id     | integer       | not null, unique, foreign key |
 | created_at | datetime      | not null           |
