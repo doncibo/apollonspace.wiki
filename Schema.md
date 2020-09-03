@@ -17,7 +17,7 @@
 | title   | string        | not null              |
 | url     | string        | not null              |
 | description | string        |                   |
-| user_id     | integer       | not null, unique, foreign key |
+| user_id     | integer       | not null, foreign key |
 | created_at | datetime      | not null           |
 | updated_at | datetime      | not null           |
 * user_id references User.id
@@ -28,7 +28,7 @@
 | :---        |    :----:   |:---                 |
 | id      | integer  | not null, primary key      |
 | user_id   | integer       | not null, foreign key |
-| music_id     | integer     | not null, unique, foreign key |
+| music_id     | integer     | not null, foreign key |
 | created_at | datetime      | not null           |
 | updated_at | datetime      | not null           |
 * user_id references User.id
@@ -41,7 +41,7 @@
 | id      | integer  | not null, primary key      |
 | comment | string        | not null              |
 | user_id   | integer       | not null, foreign key |
-| music_id     | integer     | not null, unique, foreign key |
+| music_id     | integer     | not null, foreign key |
 | created_at | datetime      | not null           |
 | updated_at | datetime      | not null           |
 * user_id references User.id
