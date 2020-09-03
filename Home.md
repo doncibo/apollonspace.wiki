@@ -1,6 +1,6 @@
 # ApollonSpace Wiki
-[Backend Routes](https://github.com/doncibo/apollonspace/wiki/Backend-Routes)
-[Frontend Routes](https://github.com/doncibo/apollonspace/wiki/Frontend-Routes)
-[MVP List](https://github.com/doncibo/apollonspace/wiki/MVPs)
-[Schema](https://github.com/doncibo/apollonspace/wiki/Schema)
+1. [Backend Routes](https://github.com/doncibo/apollonspace/wiki/Backend-Routes)
+2. [Frontend Routes](https://github.com/doncibo/apollonspace/wiki/Frontend-Routes)
+3. [MVP List](https://github.com/doncibo/apollonspace/wiki/MVPs)
+4. [Schema](https://github.com/doncibo/apollonspace/wiki/Schema)
 ## Wireframe
