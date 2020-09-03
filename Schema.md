@@ -33,6 +33,19 @@
 * user_id references User.id
 * music_id references Music.id
 ***
+### Comments Table
+***
+| Column name  | Data Type    | constraints       |
+| :---        |    :----:   |:---                 |
+| id      | integer  | not null, primary key      |
+| comment | string        | not null              |
+| user_id   | integer       | not null, foreign key |
+| music_id     | integer     | not null, unique, foreign key |
+| created_at | datetime      | not null           |
+| updated_at | datetime      | not null           |
+* user_id references User.id
+* music_id references Music.id
+***
 ### Library Table
 ***
 | Column name  | Data Type    | constraints       |
