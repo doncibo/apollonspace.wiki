@@ -1,5 +1,5 @@
 # MVP List
-### 1. - [ ] Account creation and login
+### 1. Account creation and login
    * Feature that allows users to sign up, login, and sign out.
    * Also will include a demo user login for those previewing the site.
 ### 2. Heroku
